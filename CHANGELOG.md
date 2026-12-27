@@ -11,6 +11,29 @@
 Detailed release notes per version live in `.release-notes/` (tracked from this
 commit onward). This file gives a concise summary for quick scanning.
 
+## v0.2.4 — 2026-12-27
+
+**Highlights**
+- `douban-card`: NeoDB cover resolution (downloaded and resized locally,
+  `offline` / `HUGO_DOUBANCARD_OFFLINE` opt-out, medium icon fallback) and a
+  redesigned card; attribution moved under the cover
+- Gallery shortcode always-visible captions (`captions="A|B"`) with per-image
+  `alt` text, plus spacing fixes for gallery and inline image captions
+- Shared design-token palette (`tokens.json` → `tokens.generated.css` via
+  `scripts/build-tokens.mjs`); light accent, ink scale and font stack aligned
+  with hansen-web
+- KaTeX 0.19.0 and highlight.js 11.12.0 CDN bumps
+- CDN pin consistency checker plus a scheduled upstream-drift workflow and
+  fault-injection tests
+- CI matrix tracks the two most recent Hugo releases (0.170.0 and 0.170.1)
+- README build badge replaced with a static 「停止」 badge
+
+**Bug fixes**
+- Gallery caption gap and the 2em image margin under captioned items
+- Inline image captions aligned with gallery caption styling
+- Theme-only semantic tokens and the breakpoint / z-index scales moved inside
+  `:root` so they apply
+
 ## v0.2.1 — 2026-08-27
 
 **Highlights**
